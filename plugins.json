@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T09:27:56Z",
+  "updatedAt": "2026-12-15T12:00:32Z",
   "plugins": [
     {
       "id": "community.theme.arknights",
@@ -2543,6 +2543,49 @@
           "size": 52348,
           "publishedAt": "2026-12-14T08:24:52Z",
           "changelog": "首个正式版：接入 Orahako API v1 吃什么（Fork-Cast）插件，支持大白话就餐决策、双雄转盘对决、随缘盲盒与本地防腻历史管理。"
+        }
+      ]
+    },
+    {
+      "id": "jnmc.provider",
+      "name": "济宁医学院教务",
+      "summary": "济宁医学院乘方教务系统 Provider（支持课表、作息时间、成绩与绩点统计、考试安排、学籍信息、培养方案与学籍预警）",
+      "author": "HaoxiangXia",
+      "trust": "verified",
+      "repository": "HaoxiangXia/orahako-jnmc-provider",
+      "homepage": "https://github.com/HaoxiangXia/orahako-jnmc-provider",
+      "categories": [
+        "edu",
+        "provider"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0",
+          "hosts": [
+            "210.44.16.13"
+          ],
+          "inject": [
+            "i18n",
+            "storage",
+            "providers",
+            "http",
+            "session",
+            "query"
+          ],
+          "platforms": [
+            "*"
+          ],
+          "formFactors": [
+            "desktop",
+            "mobile"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/jnmc.provider/1.0.0.zip",
+          "sha256": "c059bc433f9de1997698592e5950ced6fc438e0781a4a632d645375721dc57e5",
+          "size": 49675,
+          "publishedAt": "2026-12-15T12:00:32Z",
+          "changelog": "初始发布：支持济宁医学院乘方教务系统登录、课表与作息时间、成绩与绩点统计、考试安排、学籍信息、培养方案与学籍预警"
         }
       ]
     }
