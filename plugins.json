@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T12:27:52Z",
+  "updatedAt": "2026-12-16T13:39:07Z",
   "plugins": [
     {
       "id": "community.theme.arknights",
@@ -2661,6 +2661,33 @@
         "campus"
       ],
       "versions": [
+        {
+          "version": "1.0.1",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0",
+          "hosts": [
+            "cxcypt.ysu.edu.cn"
+          ],
+          "inject": [
+            "ui",
+            "slots",
+            "router",
+            "i18n",
+            "provider",
+            "session",
+            "query"
+          ],
+          "requires": {
+            "ysu.provider": "^1.0.0"
+          },
+          "platforms": [
+            "*"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/ysu.cxcypt/1.0.1.zip",
+          "sha256": "736bba3bf97a7ee1be5a8f7905d9a0e3bba3d36b123037d059c27067ec4d4db0",
+          "size": 26577,
+          "publishedAt": "2026-12-16T13:39:07Z"
+        },
         {
           "version": "1.0.0",
           "apiVersion": 1,
