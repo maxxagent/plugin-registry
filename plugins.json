@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T16:30:25Z",
+  "updatedAt": "2026-12-16T12:27:52Z",
   "plugins": [
     {
       "id": "community.theme.arknights",
@@ -2646,6 +2646,127 @@
           "size": 19484,
           "publishedAt": "2026-12-15T15:23:58Z",
           "changelog": "首个正式版：参照 TETR.IO 规则的俄罗斯方块插件，支持 SRS+ 旋转/180° 旋转/3-Corner T-Spin/B2B/连击乘数/All Clear +10/垃圾行 1:1 抵消与单次 8 行上限，内置零服务器 WebRTC P2P 双人实时对战（含对手实时小棋盘）及经典无尽与 40L 竞速单人模式。"
+        }
+      ]
+    },
+    {
+      "id": "ysu.cxcypt",
+      "name": "双创学分",
+      "summary": "燕山大学创新创业学分汇总、申报记录、认定记录与竞赛活动库查询",
+      "author": "Youwenqwq",
+      "trust": "verified",
+      "repository": "Youwenqwq/orahako-plugins",
+      "homepage": "https://github.com/Youwenqwq/orahako-plugins",
+      "categories": [
+        "campus"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0",
+          "hosts": [
+            "cxcypt.ysu.edu.cn"
+          ],
+          "inject": [
+            "ui",
+            "slots",
+            "router",
+            "i18n",
+            "provider",
+            "session",
+            "query"
+          ],
+          "requires": {
+            "ysu.provider": "^1.0.0"
+          },
+          "platforms": [
+            "*"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/ysu.cxcypt/1.0.0.zip",
+          "sha256": "d01cee1e6364f282c6f88347f96b296481a18d94a6dd38a2ce0df7849b76eb41",
+          "size": 26564,
+          "publishedAt": "2026-12-16T12:27:36Z"
+        }
+      ]
+    },
+    {
+      "id": "ysu.ldxt",
+      "name": "劳动教育",
+      "summary": "燕山大学劳动教育学分汇总、劳动记录与活动报名查询",
+      "author": "Youwenqwq",
+      "trust": "verified",
+      "repository": "Youwenqwq/orahako-plugins",
+      "homepage": "https://github.com/Youwenqwq/orahako-plugins",
+      "categories": [
+        "campus"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0",
+          "hosts": [
+            "ldxt.ysu.edu.cn"
+          ],
+          "inject": [
+            "ui",
+            "i18n",
+            "provider",
+            "session",
+            "query"
+          ],
+          "requires": {
+            "ysu.provider": "^1.0.0"
+          },
+          "platforms": [
+            "*"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/ysu.ldxt/1.0.0.zip",
+          "sha256": "cabdcfccdb23b09026e490046a8316eb1b9dbe42b4e9046cc9de3800f4d72815",
+          "size": 23488,
+          "publishedAt": "2026-12-16T12:27:40Z"
+        }
+      ]
+    },
+    {
+      "id": "ysu.xgxt",
+      "name": "综合测评",
+      "summary": "燕山大学综合测评成绩、指标对比、历年总览与学业成绩报告",
+      "author": "Youwenqwq",
+      "trust": "verified",
+      "repository": "Youwenqwq/orahako-plugins",
+      "homepage": "https://github.com/Youwenqwq/orahako-plugins",
+      "categories": [
+        "campus"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0",
+          "hosts": [
+            "xgxt.ysu.edu.cn"
+          ],
+          "inject": [
+            "ui",
+            "slots",
+            "router",
+            "i18n",
+            "provider",
+            "session",
+            "query"
+          ],
+          "requires": {
+            "ysu.provider": "^1.0.0"
+          },
+          "platforms": [
+            "*"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/ysu.xgxt/1.0.0.zip",
+          "sha256": "bffdb9961d1a5ee51f27b17724fce10aa87117026e2a57e5925756f8317a9048",
+          "size": 25553,
+          "publishedAt": "2026-12-16T12:27:52Z"
         }
       ]
     }
