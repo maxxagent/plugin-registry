@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T12:02:42Z",
+  "updatedAt": "2026-12-18T13:14:13Z",
   "plugins": [
     {
       "id": "community.theme.arknights",
@@ -2405,6 +2405,34 @@
         "toybox"
       ],
       "versions": [
+        {
+          "version": "1.0.6",
+          "apiVersion": 1,
+          "minAppVersion": "0.15.0",
+          "nativeCapabilities": [
+            "native.haptics@1"
+          ],
+          "hosts": [
+            "eat.march7th.codes"
+          ],
+          "customHosts": true,
+          "inject": [
+            "ui",
+            "i18n",
+            "storage",
+            "http",
+            "router",
+            "settings"
+          ],
+          "platforms": [
+            "*"
+          ],
+          "zipUrl": "https://orahako-cdn.uwen.me/plugins/codes.march7th.fork-cast/1.0.6.zip",
+          "sha256": "eee6c65f6410f23ac0744b6d2362ef82fce5e8cf9c6d37354d3c021ee8ed1b2f",
+          "size": 136034,
+          "publishedAt": "2026-12-18T13:14:13Z",
+          "changelog": "更新插件市场简介文案；在简介弹窗与设置页 Key 框补充本地存储与无状态隐私说明；移除简介页顶部胶囊徽章、消除分享弹窗重复金边外框并将海报 Logo 改为方形呈现。"
+        },
         {
           "version": "1.0.5",
           "apiVersion": 1,
