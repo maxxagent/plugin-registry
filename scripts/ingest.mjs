@@ -37,7 +37,7 @@ Options:
   --trust <level>          verified | unreviewed (new plugin; default: verified)
   --repository <owner/repo> GitHub repository slug (new plugin; inferred from homepage)
   --name <text>            Display name (new plugin; default: manifest.name)
-  --summary <text>         Short summary (new plugin; default: manifest.description)
+  --summary <text>         Short summary (default: manifest.description)
   --author <text>          Author name (new plugin; default: manifest.author)
   --homepage <url>         HTTPS homepage URL (default: manifest.homepage or repo URL)
   --categories <a,b>       Comma-separated categories (new plugin; default: manifest.categories or kind)
@@ -212,7 +212,7 @@ function buildNewPluginMetadata(manifest, release, options) {
   }
 }
 
-function updateExistingPluginMetadata(existing, manifest, release) {
+function updateExistingPluginMetadata(existing, manifest, release, options = {}) {
   if (existing.versions.some((entry) => entry.version === release.version)) {
     throw new Error(
       `Release ${manifest.id}@${release.version} already exists in plugins/${manifest.id}.json; published versions are immutable`
@@ -223,6 +223,12 @@ function updateExistingPluginMetadata(existing, manifest, release) {
   )
   const updated = { ...existing, versions }
   if (versions[0].version === release.version) {
+    const summary = isNonEmptyString(options.summary)
+      ? options.summary
+      : manifest.description
+    if (isNonEmptyString(summary)) {
+      updated.summary = summary
+    }
     if (isNonEmptyString(manifest.name)) {
       updated.name = manifest.name
     }
@@ -287,7 +293,7 @@ function main() {
 
   const nextMeta = isNewPlugin
     ? buildNewPluginMetadata(manifest, release, options)
-    : updateExistingPluginMetadata(existingMeta, manifest, release)
+    : updateExistingPluginMetadata(existingMeta, manifest, release, options)
 
   verifyArchive(bytes, nextMeta, release, { strictCustomHosts: true })
 
